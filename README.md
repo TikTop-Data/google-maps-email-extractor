@@ -2,7 +2,7 @@
 
 Google Maps Email Extractor is an Apify Actor that returns Google Maps business leads with emails, phones and socials from their websites. This repository shows how to run it from the Apify API with curl, the Python client and the JavaScript client. It holds an example input and a sample of the output.
 
-**Price: $3 per 1,000 leads until 24 December 2026, then $5 per 1,000 leads. From 25 December 2026, plain Maps data without the email scan is $2 per 1,000 places.** Duplicates and failed searches are free, and with "Only leads with an email" you pay only for leads that have one. Apify's free plan ($5 monthly credit) covers about 1,600 leads a month at $3, and about 1,000 from 25 December.
+**Price: $5 per 1,000 leads from 24 December 2026, 14:53 UTC; $3 before that. Plain Maps data without the email scan is billed as a Place ($2 per 1,000) from 24 December 2026, 14:53 UTC; before that as a Lead ($3 per 1,000).** Duplicates and failed searches are free, and with "Only leads with an email" you pay only for leads that have one. Apify's free plan ($5 monthly credit) covers about 1,600 leads a month at $3, and about 1,000 at $5.
 
 The Actor runs on Apify: [Google Maps Email Extractor on the Apify Store](https://apify.com/redfoxscout/google-maps-leads-with-emails). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
 
