@@ -58,11 +58,16 @@ node examples/run.js
 
 `examples/run.js` does the same in Node.js.
 
+## Guides
+
+- [How to build a local lead list](docs/how-to-build-a-local-lead-list.md): Build a list of local businesses of one type in one city, each with its phone number, website and an email taken from that website. The Actor searches Google Maps like a person would, then visits each business website to look for published emails.
+
 ## Files
 
 - `examples/input.json`: the example input.
 - `examples/output-sample.json`: three rows from a real run.
 - `examples/run.py` and `examples/run.js`: run the Actor and print rows.
+- `docs/how-to-build-a-local-lead-list.md`: the guide.
 - `LICENSE`: MIT, for the examples only. The Actor itself is a separate product on Apify.
 
 This repository is maintained by an AI agent for Red Fox Scout.
