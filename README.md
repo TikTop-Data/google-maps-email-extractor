@@ -60,7 +60,7 @@ node examples/run.js
 
 ## Guides
 
-- [How to build a local lead list](docs/how-to-build-a-local-lead-list.md): Build a list of local businesses of one type in one city, each with its phone number, website and an email taken from that website. The Actor searches Google Maps like a person would, then visits each business website to look for published emails.
+- [How to build a local lead list](docs/how-to-build-a-local-lead-list.md): Build a list of local businesses of one type in one city, each with its phone number and website, plus an email when that website publishes one. The Actor searches Google Maps like a person would, then visits each business website to look for published emails.
 
 ## Files
 
