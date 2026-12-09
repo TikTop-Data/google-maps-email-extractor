@@ -1,0 +1,315 @@
+[
+  {
+    "name": "North Austin Dentistry",
+    "category": "Dentist",
+    "categories": [
+      "Dentist",
+      "Cosmetic dentist",
+      "Dental clinic",
+      "Dental hygienist",
+      "Dental implants periodontist",
+      "Dental implants provider",
+      "Denture care center",
+      "Emergency dental service",
+      "Oral surgeon",
+      "Teeth whitening service"
+    ],
+    "address": "6850 Austin Center Blvd #310, Austin, TX 78731",
+    "street": "6850 Austin Center Blvd #310",
+    "city": "Austin, TX",
+    "neighborhood": "Northwest Hills",
+    "postalCode": "78731",
+    "state": "Texas",
+    "countryCode": "US",
+    "phone": "(512) 489-9933",
+    "phoneInternational": "+15124899933",
+    "website": "https://northaustindentist.com/",
+    "domain": "northaustindentist.com",
+    "rating": 4.8,
+    "reviewsCount": 754,
+    "reviewsDistribution": {
+      "oneStar": 27,
+      "twoStar": 0,
+      "threeStar": 0,
+      "fourStar": 6,
+      "fiveStar": 721
+    },
+    "description": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "openingHours": {
+      "Wednesday": "8 AM–7 PM",
+      "Thursday": "8 AM–5 PM",
+      "Friday": "8 AM–4 PM",
+      "Saturday": "9 AM–3 PM",
+      "Sunday": "Closed",
+      "Monday": "7:30 AM–6 PM",
+      "Tuesday": "7:30 AM–4 PM"
+    },
+    "additionalInfo": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot",
+        "Wheelchair accessible restroom",
+        "Wheelchair accessible seating"
+      ]
+    },
+    "highlights": [
+      "LGBTQ+ friendly"
+    ],
+    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKW3zORCh_8GumZcYEbXUDBJPDvz6Deuq8tgwxVtj_LfLnd7pVrva-bFh53sUXMp3nxRvOBQYsjOGMXd6GphpEGDb__tb7Fb0jVzOETLvQRplkBA2aA4s3IzvcrU_89SXZokDV=w1200-h800-k-no",
+    "imageUrls": [
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLeKW3zORCh_8GumZcYEbXUDBJPDvz6Deuq8tgwxVtj_LfLnd7pVrva-bFh53sUXMp3nxRvOBQYsjOGMXd6GphpEGDb__tb7Fb0jVzOETLvQRplkBA2aA4s3IzvcrU_89SXZokDV=w1200-h800-k-no"
+    ],
+    "reservationUrl": null,
+    "bookingLinks": [],
+    "latitude": 30.351763799999997,
+    "longitude": -97.75269329999999,
+    "timezone": "America/Chicago",
+    "placeId": "ChIJUfYH2QLLRIYR9a_qLP46DcY",
+    "cid": "3914725493224671224",
+    "fid": "0x8644cb02d907f651:0xc60d3afe2ceaaff5",
+    "kgmid": "/g/1td33flx",
+    "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJUfYH2QLLRIYR9a_qLP46DcY",
+    "url": "https://www.google.com/maps?cid=3914725493224671224",
+    "rank": 1,
+    "email": null,
+    "emailType": null,
+    "emails": [],
+    "emailsChecked": [],
+    "emailSources": {},
+    "websitePhones": [
+      "+1 512-458-3111",
+      "5128171168",
+      "5124583111",
+      "(512)-458-3111",
+      "+1-512-458-3111",
+      "(512) 458-3111"
+    ],
+    "websitePhonesE164": [
+      "+15124583111",
+      "+15128171168"
+    ],
+    "instagram": "https://www.instagram.com/northaustindentistry",
+    "facebook": null,
+    "linkedin": null,
+    "x": null,
+    "youtube": "https://www.youtube.com/@northaustindentistry",
+    "tiktok": "https://www.tiktok.com/@northaustindentistry",
+    "pinterest": null,
+    "whatsapp": null,
+    "telegram": null,
+    "socialProfiles": {
+      "instagram": "https://www.instagram.com/northaustindentistry",
+      "youtube": "https://www.youtube.com/@northaustindentistry",
+      "tiktok": "https://www.tiktok.com/@northaustindentistry"
+    },
+    "contactPageUrl": "https://northaustindentist.com/contact",
+    "websiteStatus": "ok",
+    "searchQuery": "dentists in Austin TX"
+  },
+  {
+    "name": "ATX Family Dental",
+    "category": "Dentist",
+    "categories": [
+      "Dentist",
+      "Cosmetic dentist",
+      "Dental clinic",
+      "Emergency dental service",
+      "Pediatric dentist",
+      "Teeth whitening service"
+    ],
+    "address": "1700 S 1st St, Austin, TX 78704",
+    "street": "1700 S 1st St",
+    "city": "Austin, TX",
+    "neighborhood": "Bouldin Creek",
+    "postalCode": "78704",
+    "state": "Texas",
+    "countryCode": "US",
+    "phone": "(512) 717-3147",
+    "phoneInternational": "+15127173147",
+    "website": "https://www.atxfamilydental.com/",
+    "domain": "atxfamilydental.com",
+    "rating": null,
+    "reviewsCount": null,
+    "reviewsDistribution": null,
+    "description": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "openingHours": {
+      "Wednesday": "8 AM–5 PM",
+      "Thursday": "8 AM–5 PM",
+      "Friday": "8 AM–4 PM",
+      "Saturday": "Closed",
+      "Sunday": "Closed",
+      "Monday": "8 AM–5 PM",
+      "Tuesday": "8 AM–5 PM"
+    },
+    "additionalInfo": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot",
+        "Wheelchair accessible restroom",
+        "Wheelchair accessible seating"
+      ]
+    },
+    "highlights": [
+      "LGBTQ+ friendly",
+      "Identifies as women-owned"
+    ],
+    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5vgHYttD3hXfte2Yrq33IOU-x2vcsUcLC6F6CxLjoC3dqQf-U0qvDr7-ccAY6MU22cei3LN2BMrOVzPK7VqN7yMzZKJDY3VyvWob4yHBTOOQe09HH6lK5AL7Opjgxoy7vHdLD=w1200-h800-k-no",
+    "imageUrls": [
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLe5vgHYttD3hXfte2Yrq33IOU-x2vcsUcLC6F6CxLjoC3dqQf-U0qvDr7-ccAY6MU22cei3LN2BMrOVzPK7VqN7yMzZKJDY3VyvWob4yHBTOOQe09HH6lK5AL7Opjgxoy7vHdLD=w1200-h800-k-no"
+    ],
+    "reservationUrl": "https://flexbook.me/atxfd?rwg_token=ALcMQYb6oToEUYLXYUm3Mfk9Cxlq-wJwMV6QhVQuAH1Rw5nl0GYEXJXTj5y0Eq8DEVgoJs-8YJ8XZY67SYJDEmeUhsty1AMoWA%3D%3D",
+    "bookingLinks": [],
+    "latitude": 30.2482229,
+    "longitude": -97.75597049999999,
+    "timezone": "America/Chicago",
+    "placeId": "ChIJb5gBC-u0RIYRHkntaUcdJGs",
+    "cid": "3134221588857878500",
+    "fid": "0x8644b4eb0b01986f:0x6b241d4769ed491e",
+    "kgmid": "/g/11cn2mvqwc",
+    "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJb5gBC-u0RIYRHkntaUcdJGs",
+    "url": "https://www.google.com/maps?cid=3134221588857878500",
+    "rank": 2,
+    "email": "info@atxfamilydental.com",
+    "emailType": "general",
+    "emails": [
+      "info@atxfamilydental.com"
+    ],
+    "emailsChecked": [
+      {
+        "email": "info@atxfamilydental.com",
+        "type": "general",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.atxfamilydental.com/"
+      }
+    ],
+    "emailSources": {
+      "info@atxfamilydental.com": "https://www.atxfamilydental.com/"
+    },
+    "websitePhones": [
+      "(512) 717-3147"
+    ],
+    "websitePhonesE164": [
+      "+15127173147"
+    ],
+    "instagram": "https://www.instagram.com/atxfamilydental",
+    "facebook": null,
+    "linkedin": null,
+    "x": null,
+    "youtube": null,
+    "tiktok": null,
+    "pinterest": null,
+    "whatsapp": null,
+    "telegram": null,
+    "socialProfiles": {
+      "instagram": "https://www.instagram.com/atxfamilydental"
+    },
+    "contactPageUrl": "https://www.atxfamilydental.com/contact",
+    "websiteStatus": "ok",
+    "searchQuery": "dentists in Austin TX"
+  },
+  {
+    "name": "Austin Dental Company | Steiner Ranch",
+    "category": "Dentist",
+    "categories": [
+      "Dentist"
+    ],
+    "address": "3810 N Quinlan Park Rd Ste 140, Austin, TX 78732",
+    "street": "3810 N Quinlan Park Rd Ste 140",
+    "city": "Austin, TX",
+    "neighborhood": "Steiner Ranch",
+    "postalCode": "78732",
+    "state": "Texas",
+    "countryCode": "US",
+    "phone": "(512) 710-4783",
+    "phoneInternational": "+15127104783",
+    "website": "https://www.austindentalco.com/",
+    "domain": "austindentalco.com",
+    "rating": null,
+    "reviewsCount": null,
+    "reviewsDistribution": null,
+    "description": null,
+    "permanentlyClosed": false,
+    "temporarilyClosed": false,
+    "openingHours": {
+      "Wednesday": "7:30 AM–4:30 PM",
+      "Thursday": "7:30 AM–4:30 PM",
+      "Friday": "7:30 AM–2 PM",
+      "Saturday": "Closed",
+      "Sunday": "Closed",
+      "Monday": "7:30 AM–4:30 PM",
+      "Tuesday": "9:30 AM–4:30 PM"
+    },
+    "additionalInfo": {
+      "Accessibility": [
+        "Wheelchair accessible entrance",
+        "Wheelchair accessible parking lot",
+        "Wheelchair accessible restroom"
+      ]
+    },
+    "highlights": [],
+    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSMSKHE_qDEE-lemPcRm2rN-61KKBA1WzAcYdIQcs9BY6Irymhge5PaLICQxw_sg6A_9wJ_ZbPy_eZtnuaIivWYaWyydKT2Db3fiNHKSwNtsCOr--YLAJUoZ814QbYXGHp1ISmIg=w1200-h800-k-no",
+    "imageUrls": [
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLdSMSKHE_qDEE-lemPcRm2rN-61KKBA1WzAcYdIQcs9BY6Irymhge5PaLICQxw_sg6A_9wJ_ZbPy_eZtnuaIivWYaWyydKT2Db3fiNHKSwNtsCOr--YLAJUoZ814QbYXGHp1ISmIg=w1200-h800-k-no"
+    ],
+    "reservationUrl": null,
+    "bookingLinks": [],
+    "latitude": 30.3751258,
+    "longitude": -97.8860397,
+    "timezone": "America/Chicago",
+    "placeId": "ChIJH6UXiss3W4YR2edl26hwYxA",
+    "cid": "2929873366001934037",
+    "fid": "0x865b37cb8a17a51f:0x106370a8db65e7d9",
+    "kgmid": "/g/11n110pfpx",
+    "googleMapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJH6UXiss3W4YR2edl26hwYxA",
+    "url": "https://www.google.com/maps?cid=2929873366001934037",
+    "rank": 3,
+    "email": "info@austindentalco.com",
+    "emailType": "general",
+    "emails": [
+      "info@austindentalco.com"
+    ],
+    "emailsChecked": [
+      {
+        "email": "info@austindentalco.com",
+        "type": "general",
+        "mx": "valid-mx",
+        "sourceUrl": "https://www.austindentalco.com/"
+      }
+    ],
+    "emailSources": {
+      "info@austindentalco.com": "https://www.austindentalco.com/"
+    },
+    "websitePhones": [
+      "+15127104783",
+      "(512)710-4783",
+      "5127104783",
+      "18552150587",
+      "(512) 710-4783",
+      "+1 (855) 215-0587"
+    ],
+    "websitePhonesE164": [
+      "+15127104783",
+      "+18552150587"
+    ],
+    "instagram": "https://www.instagram.com/austindentalco",
+    "facebook": "https://www.facebook.com/austindentalco",
+    "linkedin": null,
+    "x": null,
+    "youtube": null,
+    "tiktok": null,
+    "pinterest": null,
+    "whatsapp": null,
+    "telegram": null,
+    "socialProfiles": {
+      "facebook": "https://www.facebook.com/austindentalco",
+      "instagram": "https://www.instagram.com/austindentalco"
+    },
+    "contactPageUrl": "https://www.austindentalco.com/make-an-appointment",
+    "websiteStatus": "ok",
+    "searchQuery": "dentists in Austin TX"
+  }
+]
