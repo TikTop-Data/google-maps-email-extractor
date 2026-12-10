@@ -1,6 +1,6 @@
 # How to build a local lead list
 
-Build a list of local businesses of one type in one city, each with its phone number and website, plus an email when that website publishes one. The Actor searches Google Maps like a person would, then visits each business website to look for published emails.
+Build a list of local businesses of one type in one city, with the phone number and website that each listing shows, plus an email when that website publishes one. The Actor searches Google Maps like a person would, then visits each business website to look for published emails.
 
 ## When to use it
 
