@@ -4,7 +4,7 @@ Google Maps Email Extractor is an Apify Actor that returns Google Maps business 
 
 Price: see the [Actor page](https://apify.com/redfoxscout/google-maps-leads-with-emails)
 
-The Actor runs on Apify: [Google Maps Email Extractor on the Apify Store](https://apify.com/redfoxscout/google-maps-leads-with-emails). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
+The Actor runs on Apify: [Google Maps Email Extractor on the Apify Store](https://apify.com/redfoxscout/google-maps-leads-with-emails). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`. An example with ready-made input: [dentist-leads-dubai-checked-emails](https://apify.com/redfoxscout/google-maps-leads-with-emails/examples/dentist-leads-dubai-checked-emails).
 
 ## Sample rows
 
